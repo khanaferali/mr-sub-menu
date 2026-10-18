@@ -1,0 +1,76 @@
+# Content review before public launch
+
+Imported from the owner-supplied legacy menu on 2026-10-18. All prices and availability are historical and need owner approval.
+
+- Confirm all USD prices, portion sizes, item names, spelling, and availability.
+- Confirm dine-in and delivery currently match.
+- Confirm English/Arabic naming and ingredient descriptions; existing spelling is retained.
+- Supply food photos (optional), current contact details, opening hours, and final location before adding them publicly.
+- Confirm whether full bilingual interface/translations are required. No missing translations or dietary claims have been invented.
+- The supplied logo has been extracted without recoloring.
+
+## Items missing ingredient descriptions
+
+- Twister Sandwich
+- California Chicken
+- Chicken & shrimp
+- Italian sub
+- Royal chicken
+- Breaded chicken
+- Crispy
+- Mexican
+- Chilly chicken
+- Tawouk
+- Tuna
+- Chicken
+- Shrimp
+- Fish
+- Escalope
+- Turkey & cheese
+- Fransisco
+- Rosto
+- Potato
+- Chicken sub
+- Fajita
+- Steak sub
+- Tita’s chicken
+- Chicken oriental
+- Chicken teryaki
+- Cheese Chicken Burger Plate
+- Chicken Fillet Supreme Plate
+- Penne 4 Cheese
+- Escalope
+- Chicken Teryaki
+- Fish Fillet
+- Tawouk
+- Chicken Sub
+- Chicken Nuggets
+- Fajita Plate
+- Coleslow Salad
+- Cheese Balls
+- Curly Fries
+- French Fries Box
+- Potato Wedges
+- Chicken Nuggets 6 Pcs
+- French Fries Plate
+- Shrimps 6 pcs
+- Water
+- Ice Tea
+- Perrier
+- Laban
+- Orange juice
+- Cheddar Cheese
+- Tartar Sauce
+- Avocado Sauce
+- Honey Mustard
+- Teryaki Sauce
+- Garlic Mayo
+- Sauce Pollo
+- Cocktail Sauce
+- B.B.Q. Sauce
+- Mustard
+- Add Curly
+- Add Wedges
+- Add Chicken
+- Add Shrimps
+- Add Cheddar Patty

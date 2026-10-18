@@ -1,0 +1,8 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MenuView from '../../components/MenuView.astro';
+import type { MenuMode } from '../../data/menu';
+export function getStaticPaths() { return [{params:{mode:'dine-in'}},{params:{mode:'delivery'}}]; }
+const mode = Astro.params.mode as MenuMode;
+---
+<BaseLayout title={`${mode === 'dine-in' ? 'Dine-in' : 'Delivery'} Menu — Mr. Sub`} bodyClass="menu-page"><MenuView mode={mode}/></BaseLayout>

@@ -1,0 +1,20 @@
+---
+interface Props { small?: boolean }
+const { small = false } = Astro.props;
+---
+<div class:list={['food-art', { 'food-art-small': small }]} aria-hidden="true">
+  <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+  <svg class="sub-illustration" viewBox="0 0 540 440" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g class="sandwich-lines" transform="rotate(-18 270 220)">
+      <path d="M89 210c-7-45 25-87 70-99 70-19 157-19 222 0 43 12 75 51 70 98-35 13-75 16-118 14-80-5-160 17-244-13Z"/>
+      <path d="M116 170c3-14 15-25 27-29m44-6 16 23m34-29 14 24m38-24 13 23m38-18 13 20m34-9 12 15"/>
+      <path d="M92 223c18-8 23 22 42 12s25-9 39 4 29-19 44-7 32 8 46-2 31 15 47 5 27-8 43 2 24-15 42-8 31 4 52-9"/>
+      <path d="m100 249 68 29 46-30 69 29 57-32 53 25 47-28"/>
+      <path d="M101 264c-15 12-8 28 9 30 107 12 225 16 325-3 18-4 20-23 4-31"/>
+      <path d="M108 302c6 24 28 39 53 42 65 9 157 11 219-1 26-5 48-19 54-42M159 320l4 1m33 3 4 1m139-4 4-1m37-5 4-1"/>
+    </g>
+    <g class="art-spark"><path d="M440 60v30m-15-15h30M72 325v20m-10-10h20M467 326v30m-15-15h30"/><path d="m65 119 10 7m371 154 10-6M185 55l-4-13"/></g>
+    <path class="steam" d="M232 63c-10-13 10-20 0-33m36 29c-10-13 10-20 0-33m36 37c-10-13 10-20 0-33"/>
+  </svg>
+  <div class="art-caption">A LITTLE HEAT. A LOT OF FLAVOR.</div>
+</div>

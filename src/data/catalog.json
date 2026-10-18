@@ -1,0 +1,1381 @@
+{
+  "sourceUrl": "https://rest.thrubits.com/restaurant/mr-sub",
+  "importedOn": "2026-10-18",
+  "currency": "USD",
+  "categories": [
+    {
+      "id": "sandwiches",
+      "name": "Sandwiches",
+      "order": 0,
+      "sourceId": "11271"
+    },
+    {
+      "id": "burgers",
+      "name": "Burgers",
+      "order": 1,
+      "sourceId": "11266"
+    },
+    {
+      "id": "burger-platters",
+      "name": "Burger Platters",
+      "order": 2,
+      "sourceId": "11288"
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta",
+      "order": 3,
+      "sourceId": "11289"
+    },
+    {
+      "id": "platters",
+      "name": "Platters",
+      "order": 4,
+      "sourceId": "11292"
+    },
+    {
+      "id": "broasted",
+      "name": "Broasted",
+      "order": 5,
+      "sourceId": "16296"
+    },
+    {
+      "id": "salads",
+      "name": "Salads",
+      "order": 6,
+      "sourceId": "11410"
+    },
+    {
+      "id": "appetizers",
+      "name": "Appetizers",
+      "order": 7,
+      "sourceId": "11268"
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "order": 8,
+      "sourceId": "11409"
+    },
+    {
+      "id": "farouj",
+      "name": "Farouj",
+      "order": 9,
+      "sourceId": "16297"
+    },
+    {
+      "id": "sauces",
+      "name": "Sauces",
+      "order": 10,
+      "sourceId": "11293"
+    },
+    {
+      "id": "add-ons",
+      "name": "Add-ons",
+      "order": 11,
+      "sourceId": "11441"
+    }
+  ],
+  "items": [
+    {
+      "id": "item-105730",
+      "categoryId": "sandwiches",
+      "name": "Twister Sandwich",
+      "nameAr": "تويستر ساندويش",
+      "description": "",
+      "price": 700,
+      "image": null,
+      "order": 0
+    },
+    {
+      "id": "item-105734",
+      "categoryId": "sandwiches",
+      "name": "California Chicken",
+      "nameAr": "كاليفورنيا تشكن",
+      "description": "",
+      "price": 700,
+      "image": null,
+      "order": 1
+    },
+    {
+      "id": "item-179980",
+      "categoryId": "sandwiches",
+      "name": "Chicken & shrimp",
+      "nameAr": "",
+      "description": "",
+      "price": 700,
+      "image": null,
+      "order": 2
+    },
+    {
+      "id": "item-179981",
+      "categoryId": "sandwiches",
+      "name": "Italian sub",
+      "nameAr": "",
+      "description": "",
+      "price": 622,
+      "image": null,
+      "order": 3
+    },
+    {
+      "id": "item-179982",
+      "categoryId": "sandwiches",
+      "name": "Royal chicken",
+      "nameAr": "",
+      "description": "",
+      "price": 666,
+      "image": null,
+      "order": 4
+    },
+    {
+      "id": "item-179983",
+      "categoryId": "sandwiches",
+      "name": "Breaded chicken",
+      "nameAr": "",
+      "description": "",
+      "price": 622,
+      "image": null,
+      "order": 5
+    },
+    {
+      "id": "item-179984",
+      "categoryId": "sandwiches",
+      "name": "Crispy",
+      "nameAr": "",
+      "description": "",
+      "price": 588,
+      "image": null,
+      "order": 6
+    },
+    {
+      "id": "item-179985",
+      "categoryId": "sandwiches",
+      "name": "Mexican",
+      "nameAr": "",
+      "description": "",
+      "price": 533,
+      "image": null,
+      "order": 7
+    },
+    {
+      "id": "item-179986",
+      "categoryId": "sandwiches",
+      "name": "Chilly chicken",
+      "nameAr": "",
+      "description": "",
+      "price": 533,
+      "image": null,
+      "order": 8
+    },
+    {
+      "id": "item-179987",
+      "categoryId": "sandwiches",
+      "name": "Tawouk",
+      "nameAr": "",
+      "description": "",
+      "price": 555,
+      "image": null,
+      "order": 9
+    },
+    {
+      "id": "item-179988",
+      "categoryId": "sandwiches",
+      "name": "Tuna",
+      "nameAr": "",
+      "description": "",
+      "price": 500,
+      "image": null,
+      "order": 10
+    },
+    {
+      "id": "item-179989",
+      "categoryId": "sandwiches",
+      "name": "Chicken",
+      "nameAr": "",
+      "description": "",
+      "price": 555,
+      "image": null,
+      "order": 11
+    },
+    {
+      "id": "item-179990",
+      "categoryId": "sandwiches",
+      "name": "Shrimp",
+      "nameAr": "",
+      "description": "",
+      "price": 667,
+      "image": null,
+      "order": 12
+    },
+    {
+      "id": "item-179991",
+      "categoryId": "sandwiches",
+      "name": "Fish",
+      "nameAr": "",
+      "description": "",
+      "price": 500,
+      "image": null,
+      "order": 13
+    },
+    {
+      "id": "item-179992",
+      "categoryId": "sandwiches",
+      "name": "Escalope",
+      "nameAr": "",
+      "description": "",
+      "price": 578,
+      "image": null,
+      "order": 14
+    },
+    {
+      "id": "item-179993",
+      "categoryId": "sandwiches",
+      "name": "Turkey & cheese",
+      "nameAr": "",
+      "description": "",
+      "price": 578,
+      "image": null,
+      "order": 15
+    },
+    {
+      "id": "item-179994",
+      "categoryId": "sandwiches",
+      "name": "Fransisco",
+      "nameAr": "",
+      "description": "",
+      "price": 611,
+      "image": null,
+      "order": 16
+    },
+    {
+      "id": "item-179995",
+      "categoryId": "sandwiches",
+      "name": "Rosto",
+      "nameAr": "",
+      "description": "",
+      "price": 755,
+      "image": null,
+      "order": 17
+    },
+    {
+      "id": "item-179996",
+      "categoryId": "sandwiches",
+      "name": "Potato",
+      "nameAr": "",
+      "description": "",
+      "price": 300,
+      "image": null,
+      "order": 18
+    },
+    {
+      "id": "item-179997",
+      "categoryId": "sandwiches",
+      "name": "Chicken sub",
+      "nameAr": "",
+      "description": "",
+      "price": 700,
+      "image": null,
+      "order": 19
+    },
+    {
+      "id": "item-179998",
+      "categoryId": "sandwiches",
+      "name": "Fajita",
+      "nameAr": "",
+      "description": "",
+      "price": 740,
+      "image": null,
+      "order": 20
+    },
+    {
+      "id": "item-179999",
+      "categoryId": "sandwiches",
+      "name": "Steak sub",
+      "nameAr": "",
+      "description": "",
+      "price": 722,
+      "image": null,
+      "order": 21
+    },
+    {
+      "id": "item-180000",
+      "categoryId": "sandwiches",
+      "name": "Tita’s chicken",
+      "nameAr": "",
+      "description": "",
+      "price": 700,
+      "image": null,
+      "order": 22
+    },
+    {
+      "id": "item-180001",
+      "categoryId": "sandwiches",
+      "name": "Chicken oriental",
+      "nameAr": "",
+      "description": "",
+      "price": 633,
+      "image": null,
+      "order": 23
+    },
+    {
+      "id": "item-180002",
+      "categoryId": "sandwiches",
+      "name": "Chicken teryaki",
+      "nameAr": "",
+      "description": "",
+      "price": 700,
+      "image": null,
+      "order": 24
+    },
+    {
+      "id": "item-105758",
+      "categoryId": "burgers",
+      "name": "Classic Burger",
+      "nameAr": "كلاسيك برغر",
+      "description": "بندورة - كبيس - خس - صوص كوكتيل",
+      "price": 611,
+      "image": null,
+      "order": 25
+    },
+    {
+      "id": "item-105759",
+      "categoryId": "burgers",
+      "name": "Chicken Burger",
+      "nameAr": "برغر دجاج",
+      "description": "مايونيز- كاتشب- كبيس- خس",
+      "price": 555,
+      "image": null,
+      "order": 26
+    },
+    {
+      "id": "item-105763",
+      "categoryId": "burgers",
+      "name": "Chicken Fillet Supreme Burg",
+      "nameAr": "تشيكن فيلية سوبريم برغر",
+      "description": "فيليه دجاج بانية - بندورة - كبيس - خس - كوكتيل صوص - جبنة - حبش",
+      "price": 700,
+      "image": null,
+      "order": 27
+    },
+    {
+      "id": "item-105769",
+      "categoryId": "burgers",
+      "name": "Chicken Tender Burger",
+      "nameAr": "برغر تندر دجاج",
+      "description": "صدر دجاج- خس- كبيس - صوص هاني ماسترد",
+      "price": 611,
+      "image": null,
+      "order": 28
+    },
+    {
+      "id": "item-105770",
+      "categoryId": "burgers",
+      "name": "Lebanese Burger",
+      "nameAr": "ليبانيز برغر",
+      "description": "بطاطا- سلطة مايونيز- كاتشب",
+      "price": 611,
+      "image": null,
+      "order": 29
+    },
+    {
+      "id": "item-105771",
+      "categoryId": "burgers",
+      "name": "Cheese Chicken Burger",
+      "nameAr": "برغر دجاج مع جبنة",
+      "description": "مايونيز- كاتشب- كبيس- خس- تشدر",
+      "price": 611,
+      "image": null,
+      "order": 30
+    },
+    {
+      "id": "item-105772",
+      "categoryId": "burgers",
+      "name": "Zinger Burger",
+      "nameAr": "زنجر برغر",
+      "description": "بندورة - كبيس - خس -صوص كوكتيل",
+      "price": 611,
+      "image": null,
+      "order": 31
+    },
+    {
+      "id": "item-105773",
+      "categoryId": "burgers",
+      "name": "Cheese Burger",
+      "nameAr": "تشيز برغر",
+      "description": "صوص كوكتيل- بندورة- كبيس- خس",
+      "price": 666,
+      "image": null,
+      "order": 32
+    },
+    {
+      "id": "item-105774",
+      "categoryId": "burgers",
+      "name": "Zinger Supreme Burger",
+      "nameAr": "زيجر سوبريم برغر",
+      "description": "بندورة - كبيس - خس -صوص كوكتيل -حبش - تشدر سلايس",
+      "price": 700,
+      "image": null,
+      "order": 33
+    },
+    {
+      "id": "item-105778",
+      "categoryId": "burgers",
+      "name": "Cajun Chicken Burger",
+      "nameAr": "برغر دجاج كاجن",
+      "description": "صوص كايجن- بندورة- كبيس- خس- تشدر",
+      "price": 666,
+      "image": null,
+      "order": 34
+    },
+    {
+      "id": "item-105782",
+      "categoryId": "burgers",
+      "name": "Mozzarella Beef Burger",
+      "nameAr": "موزاريلا بيف برغر",
+      "description": "صوص كوكتيل- بندورة- كبيس-خس-موزاريلا باتي",
+      "price": 722,
+      "image": null,
+      "order": 35
+    },
+    {
+      "id": "item-105784",
+      "categoryId": "burgers",
+      "name": "B.B.Q. Burger",
+      "nameAr": "باربكيو برغر",
+      "description": "صوص كوكتيل- باربكيو- كبيس-بصل-تشدر-حبش",
+      "price": 666,
+      "image": null,
+      "order": 36
+    },
+    {
+      "id": "item-105787",
+      "categoryId": "burgers",
+      "name": "Mushroom Burger",
+      "nameAr": "ماشروم برغر",
+      "description": "صوص الفطر- تشدر-فطر",
+      "price": 666,
+      "image": null,
+      "order": 37
+    },
+    {
+      "id": "item-105788",
+      "categoryId": "burgers",
+      "name": "Mozzarella Burger",
+      "nameAr": "موزاريلا برغر",
+      "description": "صوص كوكتيل- بندورة- كبيس-خس-موزاريلا باتي",
+      "price": 500,
+      "image": null,
+      "order": 38
+    },
+    {
+      "id": "item-105789",
+      "categoryId": "burgers",
+      "name": "Fish Burger",
+      "nameAr": "برغر سمك",
+      "description": "صوص ترتار- كبيس-خس-حامض-تشدر",
+      "price": 550,
+      "image": null,
+      "order": 39
+    },
+    {
+      "id": "item-105790",
+      "categoryId": "burgers",
+      "name": "Chicken Fillet Burger",
+      "nameAr": "برغر فيلية دجاج",
+      "description": "صوص كوكتيل- بندورة- كبيس-خس-تشدر",
+      "price": 611,
+      "image": null,
+      "order": 40
+    },
+    {
+      "id": "item-165552",
+      "categoryId": "burgers",
+      "name": "Mozzarella Chicken Burger",
+      "nameAr": "موزاريلا تشكن برغر",
+      "description": "مايونيز- كاتشب-كبيس-خس-موزاريلا باتي",
+      "price": 611,
+      "image": null,
+      "order": 41
+    },
+    {
+      "id": "item-105795",
+      "categoryId": "burger-platters",
+      "name": "Cheese Burger Plate",
+      "nameAr": "وجبة تشيز برغر",
+      "description": "- لحمة - كبيس - بندورة - كوكتيل صوص- خس -جبنة",
+      "price": 1222,
+      "image": null,
+      "order": 42
+    },
+    {
+      "id": "item-105798",
+      "categoryId": "burger-platters",
+      "name": "Mushroom Burger",
+      "nameAr": "وجبة برغر مع الفطر",
+      "description": "لحمة - صوص ماشروم- تشدر تشيز",
+      "price": 1222,
+      "image": null,
+      "order": 43
+    },
+    {
+      "id": "item-105801",
+      "categoryId": "burger-platters",
+      "name": "Mozzarella Burger",
+      "nameAr": "موزاريلا برغر وجبة",
+      "description": "قطعة موزاريلا برغر - كوكتيل - بندورة - كبيس- خس",
+      "price": 944,
+      "image": null,
+      "order": 44
+    },
+    {
+      "id": "item-105803",
+      "categoryId": "burger-platters",
+      "name": "Zinger Burger Plate",
+      "nameAr": "وجبة زنجر برغر",
+      "description": "صدر دجاج كريسبي -خس - بندورة - كبيس -كوكتيل صوص",
+      "price": 1167,
+      "image": null,
+      "order": 45
+    },
+    {
+      "id": "item-105804",
+      "categoryId": "burger-platters",
+      "name": "Lebanese Burger Plate",
+      "nameAr": "وجبة ليبانيز برغر",
+      "description": "لحمة - صلطة الملفوف - بطاطا - كاتشاب",
+      "price": 1167,
+      "image": null,
+      "order": 46
+    },
+    {
+      "id": "item-105805",
+      "categoryId": "burger-platters",
+      "name": "Chicken Tender Burger Plate",
+      "nameAr": "وجبة تندر برغر",
+      "description": "صدر دجاج متبل - خس - كبيس - هابي ماسترد",
+      "price": 1167,
+      "image": null,
+      "order": 47
+    },
+    {
+      "id": "item-105806",
+      "categoryId": "burger-platters",
+      "name": "Zinger Supreme Burger",
+      "nameAr": "وجبة زينجر سوبريم برغر",
+      "description": "صدر دجاج كريسبي مع جبنة - حبش - خس -بندورة - كبيس - كوكتيل صوص",
+      "price": 1167,
+      "image": null,
+      "order": 48
+    },
+    {
+      "id": "item-105807",
+      "categoryId": "burger-platters",
+      "name": "Mozzarella Beef Burger Plate",
+      "nameAr": "وجبة موزاريلا بيف برغر",
+      "description": "لحم برغر -موزاريلا مقلية - كوكتيل -بندورة - كبيس - خس",
+      "price": 1167,
+      "image": null,
+      "order": 49
+    },
+    {
+      "id": "item-105808",
+      "categoryId": "burger-platters",
+      "name": "Cheese Chicken Burger Plate",
+      "nameAr": "وجبة تشيز تشيكن برغر",
+      "description": "",
+      "price": 1056,
+      "image": null,
+      "order": 50
+    },
+    {
+      "id": "item-105809",
+      "categoryId": "burger-platters",
+      "name": "Chicken Fillet Supreme Plate",
+      "nameAr": "وجبة دجاج فيلية سوبريم",
+      "description": "",
+      "price": 1206,
+      "image": null,
+      "order": 51
+    },
+    {
+      "id": "item-105810",
+      "categoryId": "burger-platters",
+      "name": "Classic Burger Plate",
+      "nameAr": "وجبة كلاسيك برغر",
+      "description": "لحمة - كبيس - بندورة - كوكتيل صوص",
+      "price": 1167,
+      "image": null,
+      "order": 52
+    },
+    {
+      "id": "item-105811",
+      "categoryId": "burger-platters",
+      "name": "Chicken Fillet Burger Plate",
+      "nameAr": "وجبة برغر دجاج فيليه",
+      "description": "فيليه دجاج بانية - بندورة - كبيس - خس - كوكتيل صوص",
+      "price": 1186,
+      "image": null,
+      "order": 53
+    },
+    {
+      "id": "item-105812",
+      "categoryId": "burger-platters",
+      "name": "Cajun Chicken Burger Plate",
+      "nameAr": "وجبة كايجن برغر",
+      "description": "صدر دجاج كايجن - كبيس - خس - بندورة -صوص كايجن - جبنة",
+      "price": 1222,
+      "image": null,
+      "order": 54
+    },
+    {
+      "id": "item-105813",
+      "categoryId": "burger-platters",
+      "name": "B.B.Q. Burger Plate",
+      "nameAr": "وجبة باربيكيو برغر",
+      "description": "لحمة - بصل مشوي - حبش - جبنة تشدر-صوص باربيكيو - كبيس - صوص كوكتيل",
+      "price": 1156,
+      "image": null,
+      "order": 55
+    },
+    {
+      "id": "item-105814",
+      "categoryId": "burger-platters",
+      "name": "Fish Burger Plate",
+      "nameAr": "وجبة برغر سمك",
+      "description": "فيليه سمك بانية - خس - كبيس - جبنة - صوص تارتار",
+      "price": 1167,
+      "image": null,
+      "order": 56
+    },
+    {
+      "id": "item-105822",
+      "categoryId": "pasta",
+      "name": "Penne 4 Cheese",
+      "nameAr": "باستا ٤ اجبان",
+      "description": "",
+      "price": 1200,
+      "image": null,
+      "order": 57
+    },
+    {
+      "id": "item-105823",
+      "categoryId": "pasta",
+      "name": "Fettuccine Alfredo Chicken",
+      "nameAr": "فتوتشيني تشيكن",
+      "description": "فتوتشينى -جبنة بارميزون -كريم فريش - فطر - صدر دجاج",
+      "price": 1311,
+      "image": null,
+      "order": 58
+    },
+    {
+      "id": "item-105824",
+      "categoryId": "pasta",
+      "name": "Penne Arrabiata",
+      "nameAr": "بانية ارابياتا",
+      "description": "بانيه مع صوص البندورة الحار",
+      "price": 900,
+      "image": null,
+      "order": 59
+    },
+    {
+      "id": "item-105826",
+      "categoryId": "platters",
+      "name": "Escalopino",
+      "nameAr": "صحن اسكالوبينو",
+      "description": "صدر دجاج بانية - حبش - جبنة تشدر - جبنة موزاريلا - صوص الشاف -سيزر سلاط - بطاطا",
+      "price": 1550,
+      "image": null,
+      "order": 60
+    },
+    {
+      "id": "item-105827",
+      "categoryId": "platters",
+      "name": "Steak",
+      "nameAr": "ستيك صحن",
+      "description": "(Puree)قطع لحمة مع خضرة مشوية وبطاطا",
+      "price": 2250,
+      "image": null,
+      "order": 61
+    },
+    {
+      "id": "item-105829",
+      "categoryId": "platters",
+      "name": "Philadelphia Steak",
+      "nameAr": "فيلاديلفيا ستيك صحن",
+      "description": "لحمة ستيك - موزاريلا - فليفلة - بصل - ذرة -بندورة - مايو",
+      "price": 1500,
+      "image": null,
+      "order": 62
+    },
+    {
+      "id": "item-105830",
+      "categoryId": "platters",
+      "name": "Escalope",
+      "nameAr": "اسكالوب صحن",
+      "description": "",
+      "price": 1300,
+      "image": null,
+      "order": 63
+    },
+    {
+      "id": "item-105831",
+      "categoryId": "platters",
+      "name": "Chicken Teryaki",
+      "nameAr": "دجاج ترياكي",
+      "description": "",
+      "price": 1550,
+      "image": null,
+      "order": 64
+    },
+    {
+      "id": "item-105832",
+      "categoryId": "platters",
+      "name": "Fish Fillet",
+      "nameAr": "فيلة سمك",
+      "description": "",
+      "price": 1250,
+      "image": null,
+      "order": 65
+    },
+    {
+      "id": "item-105833",
+      "categoryId": "platters",
+      "name": "Tawouk",
+      "nameAr": "طاووق",
+      "description": "",
+      "price": 1300,
+      "image": null,
+      "order": 66
+    },
+    {
+      "id": "item-105834",
+      "categoryId": "platters",
+      "name": "Chicken Sub",
+      "nameAr": "دجاج ساب",
+      "description": "",
+      "price": 1350,
+      "image": null,
+      "order": 67
+    },
+    {
+      "id": "item-105835",
+      "categoryId": "platters",
+      "name": "Chicken Nuggets",
+      "nameAr": "دجاج ناغتز",
+      "description": "",
+      "price": 1200,
+      "image": null,
+      "order": 68
+    },
+    {
+      "id": "item-105836",
+      "categoryId": "platters",
+      "name": "Chicken Milano",
+      "nameAr": "صحن تشيكن ميلانو",
+      "description": "صدران دجاج - بطاطا - باستا - خبز - زعتر - صوص ماشروم",
+      "price": 1700,
+      "image": null,
+      "order": 69
+    },
+    {
+      "id": "item-105837",
+      "categoryId": "platters",
+      "name": "Pollo Alfredo",
+      "nameAr": "صدر دجاج مشوي",
+      "description": "مع الكريم و الفطر",
+      "price": 1411,
+      "image": null,
+      "order": 70
+    },
+    {
+      "id": "item-105838",
+      "categoryId": "platters",
+      "name": "Chicken B.B.Q.",
+      "nameAr": "صحن تشكن باربكيو",
+      "description": "صدر دجاج باربيكيو - حبش - جبنة مشكلة - سيزر سلاط - بطاطا",
+      "price": 1700,
+      "image": null,
+      "order": 71
+    },
+    {
+      "id": "item-105839",
+      "categoryId": "platters",
+      "name": "Fajita Plate",
+      "nameAr": "صحن فاهيتا",
+      "description": "",
+      "price": 1400,
+      "image": null,
+      "order": 72
+    },
+    {
+      "id": "item-105840",
+      "categoryId": "platters",
+      "name": "Quesadilla Chicken",
+      "nameAr": "صحن دجاج كاساديا",
+      "description": "صدر دجاج - جبنة مشكلة - هالبينو - بندورة - بصل - بقدونس- فطر - زيتون",
+      "price": 1100,
+      "image": null,
+      "order": 73
+    },
+    {
+      "id": "item-108456",
+      "categoryId": "platters",
+      "name": "Chicken Fries Box",
+      "nameAr": "شكن فرايز بوكس",
+      "description": "بطاطا -قطعتين كريسبي - تشيدر- هلبينو- بربكيو صوص- مايونيز",
+      "price": 944,
+      "image": null,
+      "order": 74
+    },
+    {
+      "id": "item-165288",
+      "categoryId": "platters",
+      "name": "Crispy Strips 8 Pcs",
+      "nameAr": "كريسبي ستربس",
+      "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
+      "price": 1700,
+      "image": null,
+      "order": 75
+    },
+    {
+      "id": "item-165290",
+      "categoryId": "platters",
+      "name": "Crispy Strips 3 Pcs",
+      "nameAr": "كريسبي ستربس",
+      "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
+      "price": 1050,
+      "image": null,
+      "order": 76
+    },
+    {
+      "id": "item-165291",
+      "categoryId": "platters",
+      "name": "Crispy Strips 5 Pcs",
+      "nameAr": "كريسبي ستربس",
+      "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
+      "price": 1300,
+      "image": null,
+      "order": 77
+    },
+    {
+      "id": "item-165292",
+      "categoryId": "platters",
+      "name": "Crispy Strips 10 Pcs",
+      "nameAr": "كريسبي ستربس",
+      "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
+      "price": 2100,
+      "image": null,
+      "order": 78
+    },
+    {
+      "id": "item-165293",
+      "categoryId": "platters",
+      "name": "Crispy Strips 15 Pcs",
+      "nameAr": "كريسبي ستربس",
+      "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
+      "price": 2850,
+      "image": null,
+      "order": 79
+    },
+    {
+      "id": "item-150232",
+      "categoryId": "broasted",
+      "name": "Farouj broasted 8(pcs)",
+      "nameAr": "",
+      "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
+      "price": 2000,
+      "image": null,
+      "order": 80
+    },
+    {
+      "id": "item-150233",
+      "categoryId": "broasted",
+      "name": "1/2 farouj broasted",
+      "nameAr": "",
+      "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
+      "price": 1100,
+      "image": null,
+      "order": 81
+    },
+    {
+      "id": "item-105853",
+      "categoryId": "salads",
+      "name": "Pasta Tuna Salad",
+      "nameAr": "سلطة باستا بالتونا",
+      "description": "زيتون - فليفلة - ذرة - فاصوليا حمراء - بالميتو - تونا",
+      "price": 900,
+      "image": null,
+      "order": 82
+    },
+    {
+      "id": "item-105854",
+      "categoryId": "salads",
+      "name": "Salad Bar",
+      "nameAr": "سلطة بار",
+      "description": "خس - ملفوف - هليون - خيار -بندورة -ذرة - بالميتو - زيتون -جبنة -تونا -ارضي شوكي",
+      "price": 900,
+      "image": null,
+      "order": 83
+    },
+    {
+      "id": "item-105855",
+      "categoryId": "salads",
+      "name": "Chicken Caeser Salad",
+      "nameAr": "سلطة دجاج سيزر",
+      "description": "صدر دجاج- خس- بندورة كرزية- جبنة البارميزان- توست- صوص السيزر",
+      "price": 800,
+      "image": null,
+      "order": 84
+    },
+    {
+      "id": "item-105856",
+      "categoryId": "salads",
+      "name": "Caesar Salad",
+      "nameAr": "سلطة سيزر",
+      "description": "خس- بندورة كرزية- جبنة البارميزان- توست- صوص السيزر",
+      "price": 700,
+      "image": null,
+      "order": 85
+    },
+    {
+      "id": "item-105857",
+      "categoryId": "salads",
+      "name": "Tuna Salad",
+      "nameAr": "سلطة تونا",
+      "description": "خس -خيار -تونا -ذرة -بندورة",
+      "price": 700,
+      "image": null,
+      "order": 86
+    },
+    {
+      "id": "item-105858",
+      "categoryId": "salads",
+      "name": "Pasta Salad",
+      "nameAr": "سلطة الباستا",
+      "description": "زيتون -فليفلة - ذرة - فاصوليا حمراء - بالميتة",
+      "price": 700,
+      "image": null,
+      "order": 87
+    },
+    {
+      "id": "item-105859",
+      "categoryId": "salads",
+      "name": "Greek Salad",
+      "nameAr": "سلطة يونانية",
+      "description": "خس -خيار -بندورة كرزية -فليفلة -زيتون -جينة",
+      "price": 700,
+      "image": null,
+      "order": 88
+    },
+    {
+      "id": "item-105860",
+      "categoryId": "salads",
+      "name": "Coleslow Salad",
+      "nameAr": "سلطة الملفوف",
+      "description": "",
+      "price": 433,
+      "image": null,
+      "order": 89
+    },
+    {
+      "id": "item-105861",
+      "categoryId": "salads",
+      "name": "Chicken Salad",
+      "nameAr": "سلطة دجاج",
+      "description": "صدر دجاج -خس -خيار -بندورة -ذرة -فطر طازج -بالميتو",
+      "price": 700,
+      "image": null,
+      "order": 90
+    },
+    {
+      "id": "item-105862",
+      "categoryId": "salads",
+      "name": "Season Salad",
+      "nameAr": "سلطة الموسم",
+      "description": "خس - خيار - بندورة -ذرة",
+      "price": 600,
+      "image": null,
+      "order": 91
+    },
+    {
+      "id": "item-105863",
+      "categoryId": "salads",
+      "name": "Pasta Chicken Salad",
+      "nameAr": "سلطة باستا بالدجاج",
+      "description": "دجاج -زيتون -فليفلة - ذرة -فاصوليا حمراء - بالميتو",
+      "price": 800,
+      "image": null,
+      "order": 92
+    },
+    {
+      "id": "item-105864",
+      "categoryId": "salads",
+      "name": "Rocca + Mushroom",
+      "nameAr": "سلطة روكا مع الفطر",
+      "description": "خس -روكا-فطر طازج-جبنة بارميزان-بندورة كرزية -بصل جوانح",
+      "price": 800,
+      "image": null,
+      "order": 93
+    },
+    {
+      "id": "item-106101",
+      "categoryId": "salads",
+      "name": "Salad Shrimp",
+      "nameAr": "قريدس سلطة",
+      "description": "روكا -خس ميكس - قريدس -بندورة كرزية -افوكا",
+      "price": 1100,
+      "image": null,
+      "order": 94
+    },
+    {
+      "id": "item-106102",
+      "categoryId": "salads",
+      "name": "Pasta Shrimp",
+      "nameAr": "سلطة باستا مع قريدس",
+      "description": "زيتون -فليفلة - ذرة - فاصوليا حمراء - بالميتو -قريدس",
+      "price": 900,
+      "image": null,
+      "order": 95
+    },
+    {
+      "id": "item-120168",
+      "categoryId": "salads",
+      "name": "Chicken avoca salad",
+      "nameAr": "",
+      "description": "شكن _ افوكا_ خس _ زيتون_ بندورة _ ذرة _ تورتيلا _ جوز",
+      "price": 1000,
+      "image": null,
+      "order": 96
+    },
+    {
+      "id": "item-139794",
+      "categoryId": "salads",
+      "name": "Fattouch",
+      "nameAr": "فتوش",
+      "description": "بندورة ،خس، خيار،بقدونس ،نعنع،فجل ،زعتر،بقلة،بصل أخصر،حامض وزيت صوص",
+      "price": 550,
+      "image": null,
+      "order": 97
+    },
+    {
+      "id": "item-105744",
+      "categoryId": "appetizers",
+      "name": "Cheese Balls",
+      "nameAr": "كرات الجبنة",
+      "description": "",
+      "price": 467,
+      "image": null,
+      "order": 98
+    },
+    {
+      "id": "item-105740",
+      "categoryId": "appetizers",
+      "name": "Curly Fries",
+      "nameAr": "بطاطا كرلي",
+      "description": "",
+      "price": 500,
+      "image": null,
+      "order": 99
+    },
+    {
+      "id": "item-105747",
+      "categoryId": "appetizers",
+      "name": "French Fries Box",
+      "nameAr": "علبة بطاطا",
+      "description": "",
+      "price": 333,
+      "image": null,
+      "order": 100
+    },
+    {
+      "id": "item-105751",
+      "categoryId": "appetizers",
+      "name": "Potato Wedges",
+      "nameAr": "بطاطا ودجز",
+      "description": "",
+      "price": 500,
+      "image": null,
+      "order": 101
+    },
+    {
+      "id": "item-105756",
+      "categoryId": "appetizers",
+      "name": "Chicken Nuggets 6 Pcs",
+      "nameAr": "دجاج ناغتس",
+      "description": "",
+      "price": 500,
+      "image": null,
+      "order": 102
+    },
+    {
+      "id": "item-105757",
+      "categoryId": "appetizers",
+      "name": "French Fries Plate",
+      "nameAr": "صحن بطاطا",
+      "description": "",
+      "price": 700,
+      "image": null,
+      "order": 103
+    },
+    {
+      "id": "item-150230",
+      "categoryId": "appetizers",
+      "name": "Shrimps 6 pcs",
+      "nameAr": "",
+      "description": "",
+      "price": 650,
+      "image": null,
+      "order": 104
+    },
+    {
+      "id": "item-105851",
+      "categoryId": "beverages",
+      "name": "Water",
+      "nameAr": "مياه",
+      "description": "",
+      "price": 28,
+      "image": null,
+      "order": 105
+    },
+    {
+      "id": "item-105852",
+      "categoryId": "beverages",
+      "name": "Soft Drinks",
+      "nameAr": "مشروبات غازية",
+      "description": "PEPSI - DIET PEPSI - 7 UP - DIET 7 UP- MIRANDA",
+      "price": 106,
+      "image": null,
+      "order": 106
+    },
+    {
+      "id": "item-106103",
+      "categoryId": "beverages",
+      "name": "Ice Tea",
+      "nameAr": "ايس تي",
+      "description": "",
+      "price": 111,
+      "image": null,
+      "order": 107
+    },
+    {
+      "id": "item-106104",
+      "categoryId": "beverages",
+      "name": "Perrier",
+      "nameAr": "بيرية",
+      "description": "",
+      "price": 88,
+      "image": null,
+      "order": 108
+    },
+    {
+      "id": "item-106105",
+      "categoryId": "beverages",
+      "name": "Laban",
+      "nameAr": "لبن",
+      "description": "",
+      "price": 122,
+      "image": null,
+      "order": 109
+    },
+    {
+      "id": "item-121106",
+      "categoryId": "beverages",
+      "name": "Orange juice",
+      "nameAr": "عصير ليمون",
+      "description": "",
+      "price": 144,
+      "image": null,
+      "order": 110
+    },
+    {
+      "id": "item-150234",
+      "categoryId": "farouj",
+      "name": "Farouj fahem",
+      "nameAr": "فروج فحم",
+      "description": "صحن رز كبير، بطاطا، كبيس، توم،دقوس",
+      "price": 1833,
+      "image": null,
+      "order": 111
+    },
+    {
+      "id": "item-150235",
+      "categoryId": "farouj",
+      "name": "1/2 farouj fahem",
+      "nameAr": "",
+      "description": "رز صغير، بطاطا، توم، كبيس، دقوس",
+      "price": 1055,
+      "image": null,
+      "order": 112
+    },
+    {
+      "id": "item-105841",
+      "categoryId": "sauces",
+      "name": "Cheddar Cheese",
+      "nameAr": "جبنة تشيدر",
+      "description": "",
+      "price": 100,
+      "image": null,
+      "order": 113
+    },
+    {
+      "id": "item-105842",
+      "categoryId": "sauces",
+      "name": "Tartar Sauce",
+      "nameAr": "تارتار صوص",
+      "description": "",
+      "price": 100,
+      "image": null,
+      "order": 114
+    },
+    {
+      "id": "item-105843",
+      "categoryId": "sauces",
+      "name": "Avocado Sauce",
+      "nameAr": "افوكا صوص",
+      "description": "",
+      "price": 67,
+      "image": null,
+      "order": 115
+    },
+    {
+      "id": "item-105844",
+      "categoryId": "sauces",
+      "name": "Honey Mustard",
+      "nameAr": "هاني ماسترد",
+      "description": "",
+      "price": 44,
+      "image": null,
+      "order": 116
+    },
+    {
+      "id": "item-105845",
+      "categoryId": "sauces",
+      "name": "Teryaki Sauce",
+      "nameAr": "ترياكي صوص",
+      "description": "",
+      "price": 100,
+      "image": null,
+      "order": 117
+    },
+    {
+      "id": "item-105846",
+      "categoryId": "sauces",
+      "name": "Garlic Mayo",
+      "nameAr": "ثوم",
+      "description": "",
+      "price": 56,
+      "image": null,
+      "order": 118
+    },
+    {
+      "id": "item-105847",
+      "categoryId": "sauces",
+      "name": "Sauce Pollo",
+      "nameAr": "صوص بولو",
+      "description": "",
+      "price": 150,
+      "image": null,
+      "order": 119
+    },
+    {
+      "id": "item-105848",
+      "categoryId": "sauces",
+      "name": "Cocktail Sauce",
+      "nameAr": "كوكتيل صوص",
+      "description": "",
+      "price": 67,
+      "image": null,
+      "order": 120
+    },
+    {
+      "id": "item-105849",
+      "categoryId": "sauces",
+      "name": "B.B.Q. Sauce",
+      "nameAr": "باربكيو صوص",
+      "description": "",
+      "price": 100,
+      "image": null,
+      "order": 121
+    },
+    {
+      "id": "item-105850",
+      "categoryId": "sauces",
+      "name": "Mustard",
+      "nameAr": "خردل",
+      "description": "",
+      "price": 100,
+      "image": null,
+      "order": 122
+    },
+    {
+      "id": "item-106108",
+      "categoryId": "add-ons",
+      "name": "Add Curly",
+      "nameAr": "زيادة كورلي",
+      "description": "",
+      "price": 165,
+      "image": null,
+      "order": 123
+    },
+    {
+      "id": "item-106109",
+      "categoryId": "add-ons",
+      "name": "Add Wedges",
+      "nameAr": "زيادة ودجز",
+      "description": "",
+      "price": 165,
+      "image": null,
+      "order": 124
+    },
+    {
+      "id": "item-106110",
+      "categoryId": "add-ons",
+      "name": "Add Chicken",
+      "nameAr": "زيادة دجاج",
+      "description": "",
+      "price": 277,
+      "image": null,
+      "order": 125
+    },
+    {
+      "id": "item-106111",
+      "categoryId": "add-ons",
+      "name": "Add Shrimps",
+      "nameAr": "زيادة قريدس",
+      "description": "",
+      "price": 222,
+      "image": null,
+      "order": 126
+    },
+    {
+      "id": "item-106112",
+      "categoryId": "add-ons",
+      "name": "Add Cheddar Patty",
+      "nameAr": "زيادة تشيدر باتي",
+      "description": "",
+      "price": 155,
+      "image": null,
+      "order": 127
+    },
+    {
+      "id": "item-150236",
+      "categoryId": "add-ons",
+      "name": "Rice (big)",
+      "nameAr": "",
+      "description": "صحن رز كبير",
+      "price": 333,
+      "image": null,
+      "order": 128
+    },
+    {
+      "id": "item-150237",
+      "categoryId": "add-ons",
+      "name": "Rice (small)",
+      "nameAr": "",
+      "description": "صحن رز صغير",
+      "price": 222,
+      "image": null,
+      "order": 129
+    }
+  ]
+}

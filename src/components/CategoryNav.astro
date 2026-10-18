@@ -1,0 +1,6 @@
+---
+import type { Category } from '../data/menu';
+interface Props { categories: Category[] }
+const { categories } = Astro.props;
+---
+<nav class="category-nav" aria-label="Menu categories"><div class="category-scroll">{categories.map((c,i)=><a href={`#${c.id}`} data-category={c.id} class:list={['category-link',{'active':i===0}]} aria-current={i===0?'location':undefined}>{c.name}</a>)}</div></nav>

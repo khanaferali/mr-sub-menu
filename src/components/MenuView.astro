@@ -1,0 +1,25 @@
+---
+import { getMenu, type MenuMode } from '../data/menu';
+import MenuItem from './MenuItem.astro';
+import CategoryNav from './CategoryNav.astro';
+import Icon from './Icon.astro';
+import FoodArt from './FoodArt.astro';
+interface Props { mode: MenuMode }
+const { mode } = Astro.props;
+const categories = getMenu(mode);
+const total = categories.reduce((n,c)=>n+c.items.length,0);
+const title = mode === 'dine-in' ? 'Dine-in menu' : 'Delivery menu';
+---
+<header class="menu-header"><div class="menu-header-inner"><a class="brand" href="/" aria-label="Mr. Sub home"><img src="/logo.webp" width="52" height="52" alt="Mr. Sub"/><span>MR. SUB<small>SANDWICHES & DINER</small></span></a><a href="/" class="home-link" aria-label="Back to welcome"><Icon name="back"/><span>Back to welcome</span></a></div></header>
+<main id="main">
+  <section class="menu-intro"><div class="menu-intro-inner"><div><p class="eyebrow">THE GOOD STUFF</p><h1>{title}<span>.</span></h1><p>{mode==='dine-in' ? 'Settle in. Find your next favorite.' : 'Your favorites, wherever you are.'}</p><nav class="menu-switch" aria-label="Menu type"><a href="/menu/dine-in/" aria-current={mode==='dine-in'?'page':undefined}><Icon name="dine"/>Dine-in</a><a href="/menu/delivery/" aria-current={mode==='delivery'?'page':undefined}><Icon name="delivery"/>Delivery</a></nav></div><FoodArt small/></div></section>
+  <CategoryNav categories={categories}/>
+  <div class="menu-content">
+    <div class="menu-tools"><div class="search-wrap"><Icon name="search"/><label class="sr-only" for="menu-search">Search menu items and ingredients</label><input type="search" id="menu-search" placeholder="What are you craving?" autocomplete="off"/><button type="button" id="clear-search" aria-label="Clear search" hidden><Icon name="close"/></button></div><span class="menu-meta">{categories.length} categories <span>·</span> <span id="item-count">{total} items</span></span></div>
+    <p id="search-status" class="sr-only" role="status" aria-live="polite"></p>
+    <div id="no-results" class="no-results" hidden><Icon name="search"/><h2>No bites found.</h2><p>Try a different item or ingredient.</p><button type="button" id="reset-search">Show the full menu <span aria-hidden="true">↗</span></button></div>
+    {categories.map((c,index)=><section id={c.id} class="menu-section" aria-labelledby={`title-${c.id}`}><div class="section-heading"><span class="section-number" aria-hidden="true">{String(index+1).padStart(2,'0')}</span><h2 id={`title-${c.id}`}>{c.name}</h2><span class="section-count">{c.items.length} items</span><span class="heading-star" aria-hidden="true">✳</span></div><div class="items-grid">{c.items.map((item,index)=><MenuItem item={item} index={index}/>)}</div></section>)}
+    <footer class="menu-footer"><a href="/" class="footer-wordmark">MR. SUB<span>sandwiches & diner</span></a><p>DELICIOUS. ORIGINAL. ON FIRE.</p><a class="back-top" href="#main">Back to top<Icon name="up"/></a></footer>
+  </div>
+</main>
+<script src="../scripts/menu.ts"></script>
