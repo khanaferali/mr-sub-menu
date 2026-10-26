@@ -18,6 +18,8 @@ export function validateCatalog(data) {
   for (const item of data.items) {
     if (!cats.has(item.categoryId)) fail('Every item must belong to a category.');
     if (!Number.isSafeInteger(item.price) || item.price < 0 || item.price > 10000000) fail('Price must be a positive amount or zero.');
+    if (item.halfPortion !== undefined && typeof item.halfPortion !== 'boolean') fail('Invalid half portion availability.');
+    if ((item.halfPortion || item.halfPrice != null) && (!Number.isSafeInteger(item.halfPrice) || item.halfPrice < 0 || item.halfPrice > 10000000)) fail('Half portion needs a valid price.');
     if (typeof item.description !== 'string' || item.description.length > 5000) fail('Description must be at most 5000 characters.');
     if (item.nameAr !== undefined && (typeof item.nameAr !== 'string' || item.nameAr.length > 200)) fail('Invalid Arabic name.');
     if (item.image !== null && (typeof item.image !== 'string' || !/^\/images\/[a-zA-Z0-9._/-]+$/.test(item.image) || item.image.includes('..'))) fail('Image must be a local /images/ path.');

@@ -1,6 +1,6 @@
 import catalog from './catalog.json';
 export type MenuMode = 'dine-in' | 'delivery';
-export interface MenuItem { id: string; categoryId: string; name: string; nameAr?: string; description: string; price: number; image: string | null; order: number; hidden?: boolean }
+export interface MenuItem { id: string; categoryId: string; name: string; nameAr?: string; description: string; price: number; halfPortion?: boolean; halfPrice?: number | null; image: string | null; order: number; hidden?: boolean }
 export interface Category { id: string; name: string; order: number; hidden?: boolean }
 type ItemOverride = Partial<Omit<MenuItem, 'id'>>;
 type CategoryOverride = Partial<Omit<Category, 'id'>>;
@@ -14,3 +14,6 @@ export function getMenu(mode: MenuMode, overrides: Overrides = menuOverrides[mod
   return categories.map(c => ({ ...c, items: items.filter(i => i.categoryId === c.id) })).filter(c => c.items.length);
 }
 export const formatPrice = (cents: number) => '$' + (cents / 100).toFixed(2);
+
+// Half salads cost half the full portion plus $0.50, rounded to the nearest cent.
+export const halfSaladPrice = (cents: number) => Math.round(cents / 2) + 50;

@@ -6,5 +6,5 @@ const { item, index } = Astro.props;
 <article class="menu-item" id={item.id} data-search={`${item.name} ${item.nameAr || ''} ${item.description}`}>
   {item.image && <img class="item-photo" src={item.image} alt={item.name} width="88" height="88" loading="lazy" decoding="async"/>}
   <div class="item-copy"><span class="item-index" aria-hidden="true">{String(index + 1).padStart(2,'0')}</span><div><h3>{item.name}</h3>{item.nameAr && <p class="item-ar" lang="ar" dir="rtl">{item.nameAr}</p>}{item.description && <p class="item-description" dir="auto" lang={/[\u0600-\u06ff]/.test(item.description) ? 'ar' : 'en'}>{item.description}</p>}</div></div>
-  <span class="item-price"><span class="sr-only">Price: </span>{formatPrice(item.price)}</span>
+  {item.halfPortion && typeof item.halfPrice === 'number' ? <div class="item-price portion-prices"><span><small>Full</small>{formatPrice(item.price)}</span><span><small>Half</small>{formatPrice(item.halfPrice)}</span></div> : <span class="item-price"><span class="sr-only">Price: </span>{formatPrice(item.price)}</span>}
 </article>

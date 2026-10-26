@@ -23,6 +23,7 @@ function render(){
  const query=$('search').value.toLocaleLowerCase();const rows=ordered(catalog.items.filter(i=>i.categoryId===selected));$('items').replaceChildren();
  for(const item of rows.filter(i=>(i.name+' '+(i.nameAr||'')+' '+i.description).toLocaleLowerCase().includes(query))){
   const row=el('article',undefined,'item'),copy=el('div',undefined,'item-copy');copy.append(el('h3',item.name),el('p',item.description||'No description yet.'));
+  if(item.halfPortion)copy.append(el('p','Half portion: $'+(item.halfPrice/100).toFixed(2)));
   if(item.hidden)copy.append(el('span','Hidden from menu','badge'));
   if(item.image){const img=el('img');img.src=item.image;img.alt='';row.append(img);}
   row.append(copy,el('span','$'+(item.price/100).toFixed(2),'price'),button('Edit',()=>openEditor('item',item)),button('↑',()=>move(rows,item,-1),'move'),button('↓',()=>move(rows,item,1),'move'));
@@ -38,6 +39,10 @@ function openEditor(type,row){
   field('Arabic name (optional)','nameAr',row?.nameAr).maxLength=200;
   const description=field('Customer description — fillings, toppings, sauces and sides','description',row?.description,'textarea');description.maxLength=5000;
   const price=field('Price in USD','price',row?(row.price/100).toFixed(2):'','number');price.min='0';price.max='100000';price.step='.01';price.required=true;
+  const halfLabel=el('label',undefined,'checkbox'),halfEnabled=el('input');halfEnabled.type='checkbox';halfEnabled.name='halfPortion';halfEnabled.checked=row?.halfPortion??(!row&&['salads','pasta'].includes(selected));halfLabel.append(halfEnabled,document.createTextNode('Half portion available'));$('fields').append(halfLabel);
+  const halfPrice=field('Half portion price in USD','halfPrice',row?.halfPrice!=null?(row.halfPrice/100).toFixed(2):(price.value?((Math.round(Math.round(Number(price.value)*100)/2)+50)/100).toFixed(2):''),'number');halfPrice.min='0';halfPrice.max='100000';halfPrice.step='.01';
+  const suggested=button('Use half the full price + $0.50',()=>{if(price.value)halfPrice.value=((Math.round(Math.round(Number(price.value)*100)/2)+50)/100).toFixed(2);});$('fields').append(suggested);
+  const toggleHalf=()=>{halfPrice.disabled=!halfEnabled.checked;halfPrice.required=halfEnabled.checked;halfPrice.parentElement.hidden=!halfEnabled.checked;suggested.hidden=!halfEnabled.checked;};halfEnabled.addEventListener('change',toggleHalf);toggleHalf();
   const label=el('label','Category'),select=el('select');select.name='categoryId';for(const c of ordered(catalog.categories)){const option=el('option',c.name);option.value=c.id;select.append(option);}select.value=row?.categoryId||selected;label.append(select);$('fields').append(label);
   const imageLabel=el('label','Photo'),image=el('select');image.name='image';const none=el('option','No photo');none.value='';image.append(none);for(const src of new Set([...images,...(row?.image?[row.image]:[])])){const option=el('option',src.split('/').pop());option.value=src;image.append(option);}image.value=row?.image||'';imageLabel.append(image);$('fields').append(imageLabel);
   $('fields').append(el('p','Photos are selected from the project’s public/images folder.','hint'));
@@ -49,7 +54,7 @@ $('edit-form').onsubmit=event=>{
  event.preventDefault();const data=new FormData(event.currentTarget);const name=String(data.get('name')).trim();if(!name)return;
  const {type,row}=editing;const list=type==='item'?catalog.items:catalog.categories;
  const value={...row,id:row?.id||type+'-'+crypto.randomUUID(),name,hidden:data.has('hidden'),order:row?.order??Math.max(-1,...list.map(r=>r.order))+1};
- if(type==='item')Object.assign(value,{nameAr:String(data.get('nameAr')).trim(),description:String(data.get('description')).trim(),price:Math.round(Number(data.get('price'))*100),categoryId:String(data.get('categoryId')),image:String(data.get('image'))||null});
+ if(type==='item')Object.assign(value,{nameAr:String(data.get('nameAr')).trim(),description:String(data.get('description')).trim(),price:Math.round(Number(data.get('price'))*100),halfPortion:data.has('halfPortion'),halfPrice:data.has('halfPortion')?Math.round(Number(data.get('halfPrice'))*100):null,categoryId:String(data.get('categoryId')),image:String(data.get('image'))||null});
  if(row)list[list.indexOf(row)]=value;else list.push(value);if(type==='category')selected=value.id;
  $('editor').close();changed();
 };
