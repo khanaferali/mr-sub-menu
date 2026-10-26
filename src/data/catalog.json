@@ -93,7 +93,7 @@
       "name": "California Chicken",
       "nameAr": "كاليفورنيا تشكن",
       "description": "",
-      "price": 700,
+      "price": 650,
       "image": null,
       "order": 1
     },
@@ -103,7 +103,7 @@
       "name": "Chicken & shrimp",
       "nameAr": "",
       "description": "",
-      "price": 700,
+      "price": 650,
       "image": null,
       "order": 2
     },
@@ -113,7 +113,7 @@
       "name": "Italian sub",
       "nameAr": "",
       "description": "",
-      "price": 622,
+      "price": 620,
       "image": null,
       "order": 3
     },
@@ -133,7 +133,7 @@
       "name": "Breaded chicken",
       "nameAr": "",
       "description": "",
-      "price": 622,
+      "price": 600,
       "image": null,
       "order": 5
     },
@@ -143,7 +143,7 @@
       "name": "Crispy",
       "nameAr": "",
       "description": "",
-      "price": 588,
+      "price": 550,
       "image": null,
       "order": 6
     },
@@ -173,7 +173,7 @@
       "name": "Tawouk",
       "nameAr": "",
       "description": "",
-      "price": 555,
+      "price": 550,
       "image": null,
       "order": 9
     },
@@ -193,7 +193,7 @@
       "name": "Chicken",
       "nameAr": "",
       "description": "",
-      "price": 555,
+      "price": 500,
       "image": null,
       "order": 11
     },
@@ -203,7 +203,7 @@
       "name": "Shrimp",
       "nameAr": "",
       "description": "",
-      "price": 667,
+      "price": 600,
       "image": null,
       "order": 12
     },
@@ -223,7 +223,7 @@
       "name": "Escalope",
       "nameAr": "",
       "description": "",
-      "price": 578,
+      "price": 560,
       "image": null,
       "order": 14
     },
@@ -233,7 +233,7 @@
       "name": "Turkey & cheese",
       "nameAr": "",
       "description": "",
-      "price": 578,
+      "price": 570,
       "image": null,
       "order": 15
     },
@@ -243,7 +243,7 @@
       "name": "Fransisco",
       "nameAr": "",
       "description": "",
-      "price": 611,
+      "price": 600,
       "image": null,
       "order": 16
     },
@@ -253,7 +253,7 @@
       "name": "Rosto",
       "nameAr": "",
       "description": "",
-      "price": 755,
+      "price": 700,
       "image": null,
       "order": 17
     },
@@ -273,7 +273,7 @@
       "name": "Chicken sub",
       "nameAr": "",
       "description": "",
-      "price": 700,
+      "price": 620,
       "image": null,
       "order": 19
     },
@@ -283,7 +283,7 @@
       "name": "Fajita",
       "nameAr": "",
       "description": "",
-      "price": 740,
+      "price": 700,
       "image": null,
       "order": 20
     },
@@ -293,7 +293,7 @@
       "name": "Steak sub",
       "nameAr": "",
       "description": "",
-      "price": 722,
+      "price": 700,
       "image": null,
       "order": 21
     },
@@ -303,7 +303,7 @@
       "name": "Tita’s chicken",
       "nameAr": "",
       "description": "",
-      "price": 700,
+      "price": 650,
       "image": null,
       "order": 22
     },
@@ -313,7 +313,7 @@
       "name": "Chicken oriental",
       "nameAr": "",
       "description": "",
-      "price": 633,
+      "price": 600,
       "image": null,
       "order": 23
     },
@@ -323,7 +323,17 @@
       "name": "Chicken teryaki",
       "nameAr": "",
       "description": "",
-      "price": 700,
+      "price": 720,
+      "image": null,
+      "order": 24
+    },
+    {
+      "id": "item-180003",
+      "categoryId": "sandwiches",
+      "name": "Philadelphia",
+      "nameAr": "",
+      "description": "",
+      "price": 750,
       "image": null,
       "order": 24
     },
@@ -333,8 +343,8 @@
       "name": "Classic Burger",
       "nameAr": "كلاسيك برغر",
       "description": "بندورة - كبيس - خس - صوص كوكتيل",
-      "price": 611,
-      "image": "/images/download.webp",
+      "price": 570,
+      "image": null,
       "order": 25
     },
     {
@@ -343,7 +353,7 @@
       "name": "Chicken Burger",
       "nameAr": "برغر دجاج",
       "description": "مايونيز- كاتشب- كبيس- خس",
-      "price": 555,
+      "price": 500,
       "image": null,
       "order": 26
     },
@@ -363,7 +373,7 @@
       "name": "Chicken Tender Burger",
       "nameAr": "برغر تندر دجاج",
       "description": "صدر دجاج- خس- كبيس - صوص هاني ماسترد",
-      "price": 611,
+      "price": 550,
       "image": null,
       "order": 28
     },
@@ -373,7 +383,7 @@
       "name": "Lebanese Burger",
       "nameAr": "ليبانيز برغر",
       "description": "بطاطا- سلطة مايونيز- كاتشب",
-      "price": 611,
+      "price": 570,
       "image": null,
       "order": 29
     },
@@ -383,7 +393,7 @@
       "name": "Cheese Chicken Burger",
       "nameAr": "برغر دجاج مع جبنة",
       "description": "مايونيز- كاتشب- كبيس- خس- تشدر",
-      "price": 611,
+      "price": 550,
       "image": null,
       "order": 30
     },
@@ -393,7 +403,7 @@
       "name": "Zinger Burger",
       "nameAr": "زنجر برغر",
       "description": "بندورة - كبيس - خس -صوص كوكتيل",
-      "price": 611,
+      "price": 550,
       "image": null,
       "order": 31
     },
@@ -403,7 +413,7 @@
       "name": "Cheese Burger",
       "nameAr": "تشيز برغر",
       "description": "صوص كوكتيل- بندورة- كبيس- خس",
-      "price": 666,
+      "price": 600,
       "image": null,
       "order": 32
     },
@@ -423,7 +433,7 @@
       "name": "Cajun Chicken Burger",
       "nameAr": "برغر دجاج كاجن",
       "description": "صوص كايجن- بندورة- كبيس- خس- تشدر",
-      "price": 666,
+      "price": 620,
       "image": null,
       "order": 34
     },
@@ -433,7 +443,7 @@
       "name": "Mozzarella Beef Burger",
       "nameAr": "موزاريلا بيف برغر",
       "description": "صوص كوكتيل- بندورة- كبيس-خس-موزاريلا باتي",
-      "price": 722,
+      "price": 700,
       "image": null,
       "order": 35
     },
@@ -443,7 +453,7 @@
       "name": "B.B.Q. Burger",
       "nameAr": "باربكيو برغر",
       "description": "صوص كوكتيل- باربكيو- كبيس-بصل-تشدر-حبش",
-      "price": 666,
+      "price": 620,
       "image": null,
       "order": 36
     },
@@ -453,7 +463,7 @@
       "name": "Mushroom Burger",
       "nameAr": "ماشروم برغر",
       "description": "صوص الفطر- تشدر-فطر",
-      "price": 666,
+      "price": 620,
       "image": null,
       "order": 37
     },
@@ -463,7 +473,7 @@
       "name": "Mozzarella Burger",
       "nameAr": "موزاريلا برغر",
       "description": "صوص كوكتيل- بندورة- كبيس-خس-موزاريلا باتي",
-      "price": 500,
+      "price": 460,
       "image": null,
       "order": 38
     },
@@ -483,7 +493,7 @@
       "name": "Chicken Fillet Burger",
       "nameAr": "برغر فيلية دجاج",
       "description": "صوص كوكتيل- بندورة- كبيس-خس-تشدر",
-      "price": 611,
+      "price": 600,
       "image": null,
       "order": 40
     },
@@ -493,7 +503,7 @@
       "name": "Mozzarella Chicken Burger",
       "nameAr": "موزاريلا تشكن برغر",
       "description": "مايونيز- كاتشب-كبيس-خس-موزاريلا باتي",
-      "price": 611,
+      "price": 600,
       "image": null,
       "order": 41
     },
@@ -663,9 +673,10 @@
       "name": "Fettuccine Alfredo Chicken",
       "nameAr": "فتوتشيني تشيكن",
       "description": "فتوتشينى -جبنة بارميزون -كريم فريش - فطر - صدر دجاج",
-      "price": 1311,
+      "price": 1200,
       "image": null,
-      "order": 58
+      "order": 58,
+      "hidden": false
     },
     {
       "id": "item-105824",
@@ -673,9 +684,10 @@
       "name": "Penne Arrabiata",
       "nameAr": "بانية ارابياتا",
       "description": "بانيه مع صوص البندورة الحار",
-      "price": 900,
+      "price": 800,
       "image": null,
-      "order": 59
+      "order": 59,
+      "hidden": false
     },
     {
       "id": "item-105826",
@@ -683,9 +695,10 @@
       "name": "Escalopino",
       "nameAr": "صحن اسكالوبينو",
       "description": "صدر دجاج بانية - حبش - جبنة تشدر - جبنة موزاريلا - صوص الشاف -سيزر سلاط - بطاطا",
-      "price": 1550,
+      "price": 1300,
       "image": null,
-      "order": 60
+      "order": 0,
+      "hidden": false
     },
     {
       "id": "item-105827",
@@ -693,9 +706,10 @@
       "name": "Steak",
       "nameAr": "ستيك صحن",
       "description": "(Puree)قطع لحمة مع خضرة مشوية وبطاطا",
-      "price": 2250,
+      "price": 2000,
       "image": null,
-      "order": 61
+      "order": 1,
+      "hidden": false
     },
     {
       "id": "item-105829",
@@ -705,7 +719,8 @@
       "description": "لحمة ستيك - موزاريلا - فليفلة - بصل - ذرة -بندورة - مايو",
       "price": 1500,
       "image": null,
-      "order": 62
+      "order": 2,
+      "hidden": false
     },
     {
       "id": "item-105830",
@@ -713,9 +728,10 @@
       "name": "Escalope",
       "nameAr": "اسكالوب صحن",
       "description": "",
-      "price": 1300,
+      "price": 1100,
       "image": null,
-      "order": 63
+      "order": 3,
+      "hidden": false
     },
     {
       "id": "item-105831",
@@ -725,7 +741,7 @@
       "description": "",
       "price": 1550,
       "image": null,
-      "order": 64
+      "order": 4
     },
     {
       "id": "item-105832",
@@ -733,9 +749,10 @@
       "name": "Fish Fillet",
       "nameAr": "فيلة سمك",
       "description": "",
-      "price": 1250,
+      "price": 1000,
       "image": null,
-      "order": 65
+      "order": 5,
+      "hidden": false
     },
     {
       "id": "item-105833",
@@ -743,9 +760,10 @@
       "name": "Tawouk",
       "nameAr": "طاووق",
       "description": "",
-      "price": 1300,
+      "price": 950,
       "image": null,
-      "order": 66
+      "order": 6,
+      "hidden": false
     },
     {
       "id": "item-105834",
@@ -753,9 +771,10 @@
       "name": "Chicken Sub",
       "nameAr": "دجاج ساب",
       "description": "",
-      "price": 1350,
+      "price": 1100,
       "image": null,
-      "order": 67
+      "order": 7,
+      "hidden": false
     },
     {
       "id": "item-105835",
@@ -765,7 +784,7 @@
       "description": "",
       "price": 1200,
       "image": null,
-      "order": 68
+      "order": 8
     },
     {
       "id": "item-105836",
@@ -773,9 +792,10 @@
       "name": "Chicken Milano",
       "nameAr": "صحن تشيكن ميلانو",
       "description": "صدران دجاج - بطاطا - باستا - خبز - زعتر - صوص ماشروم",
-      "price": 1700,
+      "price": 1600,
       "image": null,
-      "order": 69
+      "order": 9,
+      "hidden": false
     },
     {
       "id": "item-105837",
@@ -783,9 +803,10 @@
       "name": "Pollo Alfredo",
       "nameAr": "صدر دجاج مشوي",
       "description": "مع الكريم و الفطر",
-      "price": 1411,
+      "price": 1200,
       "image": null,
-      "order": 70
+      "order": 10,
+      "hidden": false
     },
     {
       "id": "item-105838",
@@ -793,9 +814,10 @@
       "name": "Chicken B.B.Q.",
       "nameAr": "صحن تشكن باربكيو",
       "description": "صدر دجاج باربيكيو - حبش - جبنة مشكلة - سيزر سلاط - بطاطا",
-      "price": 1700,
+      "price": 1500,
       "image": null,
-      "order": 71
+      "order": 11,
+      "hidden": false
     },
     {
       "id": "item-105839",
@@ -803,9 +825,10 @@
       "name": "Fajita Plate",
       "nameAr": "صحن فاهيتا",
       "description": "",
-      "price": 1400,
+      "price": 1300,
       "image": null,
-      "order": 72
+      "order": 12,
+      "hidden": false
     },
     {
       "id": "item-105840",
@@ -815,7 +838,7 @@
       "description": "صدر دجاج - جبنة مشكلة - هالبينو - بندورة - بصل - بقدونس- فطر - زيتون",
       "price": 1100,
       "image": null,
-      "order": 73
+      "order": 13
     },
     {
       "id": "item-108456",
@@ -825,7 +848,7 @@
       "description": "بطاطا -قطعتين كريسبي - تشيدر- هلبينو- بربكيو صوص- مايونيز",
       "price": 944,
       "image": null,
-      "order": 74
+      "order": 14
     },
     {
       "id": "item-165288",
@@ -833,9 +856,10 @@
       "name": "Crispy Strips 8 Pcs",
       "nameAr": "كريسبي ستربس",
       "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
-      "price": 1700,
+      "price": 1500,
       "image": null,
-      "order": 75
+      "order": 17,
+      "hidden": false
     },
     {
       "id": "item-165290",
@@ -843,19 +867,21 @@
       "name": "Crispy Strips 3 Pcs",
       "nameAr": "كريسبي ستربس",
       "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
-      "price": 1050,
+      "price": 800,
       "image": null,
-      "order": 76
+      "order": 16,
+      "hidden": false
     },
     {
       "id": "item-165291",
       "categoryId": "platters",
-      "name": "Crispy Strips 5 Pcs",
+      "name": "Crispy Strips Platter",
       "nameAr": "كريسبي ستربس",
       "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
-      "price": 1300,
+      "price": 1100,
       "image": null,
-      "order": 77
+      "order": 15,
+      "hidden": false
     },
     {
       "id": "item-165292",
@@ -863,9 +889,10 @@
       "name": "Crispy Strips 10 Pcs",
       "nameAr": "كريسبي ستربس",
       "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
-      "price": 2100,
+      "price": 1850,
       "image": null,
-      "order": 78
+      "order": 18,
+      "hidden": false
     },
     {
       "id": "item-165293",
@@ -873,19 +900,21 @@
       "name": "Crispy Strips 15 Pcs",
       "nameAr": "كريسبي ستربس",
       "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
-      "price": 2850,
+      "price": 2500,
       "image": null,
-      "order": 79
+      "order": 19,
+      "hidden": false
     },
     {
       "id": "item-150232",
       "categoryId": "broasted",
-      "name": "Farouj broasted 8(pcs)",
+      "name": "Farouj broasted 8 Pcs",
       "nameAr": "",
       "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
-      "price": 2000,
+      "price": 1700,
       "image": null,
-      "order": 80
+      "order": 1,
+      "hidden": false
     },
     {
       "id": "item-150233",
@@ -893,9 +922,10 @@
       "name": "1/2 farouj broasted",
       "nameAr": "",
       "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
-      "price": 1100,
+      "price": 900,
       "image": null,
-      "order": 81
+      "order": 0,
+      "hidden": false
     },
     {
       "id": "item-105853",
@@ -970,7 +1000,7 @@
     {
       "id": "item-105860",
       "categoryId": "salads",
-      "name": "Coleslow Salad",
+      "name": "Coleslaw Salad",
       "nameAr": "سلطة الملفوف",
       "description": "",
       "price": 433,
@@ -1013,9 +1043,10 @@
       "name": "Rocca + Mushroom",
       "nameAr": "سلطة روكا مع الفطر",
       "description": "خس -روكا-فطر طازج-جبنة بارميزان-بندورة كرزية -بصل جوانح",
-      "price": 800,
+      "price": 750,
       "image": null,
-      "order": 93
+      "order": 93,
+      "hidden": false
     },
     {
       "id": "item-106101",
@@ -1023,9 +1054,10 @@
       "name": "Salad Shrimp",
       "nameAr": "قريدس سلطة",
       "description": "روكا -خس ميكس - قريدس -بندورة كرزية -افوكا",
-      "price": 1100,
+      "price": 1000,
       "image": null,
-      "order": 94
+      "order": 94,
+      "hidden": false
     },
     {
       "id": "item-106102",
@@ -1083,9 +1115,10 @@
       "name": "French Fries Box",
       "nameAr": "علبة بطاطا",
       "description": "",
-      "price": 333,
+      "price": 300,
       "image": null,
-      "order": 100
+      "order": 100,
+      "hidden": false
     },
     {
       "id": "item-105751",
@@ -1105,7 +1138,8 @@
       "description": "",
       "price": 500,
       "image": null,
-      "order": 102
+      "order": 102,
+      "hidden": false
     },
     {
       "id": "item-105757",
@@ -1113,19 +1147,21 @@
       "name": "French Fries Plate",
       "nameAr": "صحن بطاطا",
       "description": "",
-      "price": 700,
+      "price": 650,
       "image": null,
-      "order": 103
+      "order": 103,
+      "hidden": false
     },
     {
       "id": "item-150230",
       "categoryId": "appetizers",
-      "name": "Shrimps 6 pcs",
+      "name": "Shrimps 6 Pcs",
       "nameAr": "",
       "description": "",
       "price": 650,
       "image": null,
-      "order": 104
+      "order": 104,
+      "hidden": false
     },
     {
       "id": "item-105851",
@@ -1193,9 +1229,10 @@
       "name": "Farouj fahem",
       "nameAr": "فروج فحم",
       "description": "صحن رز كبير، بطاطا، كبيس، توم،دقوس",
-      "price": 1833,
+      "price": 1600,
       "image": null,
-      "order": 111
+      "order": 1,
+      "hidden": false
     },
     {
       "id": "item-150235",
@@ -1203,9 +1240,10 @@
       "name": "1/2 farouj fahem",
       "nameAr": "",
       "description": "رز صغير، بطاطا، توم، كبيس، دقوس",
-      "price": 1055,
+      "price": 850,
       "image": null,
-      "order": 112
+      "order": 0,
+      "hidden": false
     },
     {
       "id": "item-105841",
@@ -1376,6 +1414,28 @@
       "price": 222,
       "image": null,
       "order": 129
+    },
+    {
+      "id": "item-a33be4eb-63ee-49a4-a8ee-be03ea37daaf",
+      "name": "Crispy Strips 20 Pcs",
+      "hidden": false,
+      "order": 130,
+      "nameAr": "",
+      "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل",
+      "price": 3700,
+      "categoryId": "platters",
+      "image": null
+    },
+    {
+      "id": "item-22b91d08-0734-4bc0-a1e4-134cdeb82316",
+      "name": "Mega لاroasted 12 Pcs",
+      "hidden": false,
+      "order": 2,
+      "nameAr": "",
+      "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل، بيبسي كبير",
+      "price": 2700,
+      "categoryId": "broasted",
+      "image": null
     }
   ]
 }

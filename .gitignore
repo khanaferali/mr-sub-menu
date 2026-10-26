@@ -3,3 +3,6 @@ dist/
 .astro/
 .sites/
 *.log
+
+.admin-backups/
+src/data/catalog.json.admin-tmp

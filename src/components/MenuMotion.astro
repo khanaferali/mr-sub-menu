@@ -1,0 +1,15 @@
+---
+interface Props { variant: number; count: number }
+const { variant, count } = Astro.props;
+const amount = Math.max(2, Math.ceil(count / 5));
+const shapes = Array.from({length: amount}, (_, i) => ({kind:(variant*3+i)%5, x:8+((variant*31+i*57)%82), y:7+(i+.3)/amount*82, angle:((variant*23+i*47)%90)-45, speed:(i%2?-1:1)*(.65+((variant+i)%4)*.25), size:110+((variant*17+i*29)%90)}));
+---
+<div class="menu-motion" aria-hidden="true">
+{shapes.map(s => <svg class="motion-food" data-drift={s.speed} data-angle={s.angle} style={`left:${s.x}%;top:${s.y}%;--shape-size:${s.size}px;--shape-angle:${s.angle}deg`} viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+{s.kind===0 && <><path d="M18 45C20 8 100 8 102 45Z"/><path d="m35 29 4-3m18-5 3 4m17 1 4 3M18 55l12-5 15 8 15-7 15 7 15-8 12 5M20 64h80M20 73h80c0 18-80 18-80 0Zm15-9 18 10 18-10"/></>}
+{s.kind===1 && <><ellipse cx="60" cy="50" rx="38" ry="30"/><ellipse cx="60" cy="50" rx="29" ry="22"/><path d="M60 29v42M33 43l54 14M33 57l54-14m-40-7 3 3m25-2-3 3m-24 22 3-3m25 2-3-3"/></>}
+{s.kind===2 && <><ellipse cx="60" cy="50" rx="36" ry="23"/><ellipse cx="60" cy="50" rx="28" ry="17"/><path d="m42 43 6 3m22-4 6 3m-20 14 6-3"/></>}
+{s.kind===3 && <><path d="M15 64C18 9 102 9 105 64Z"/><path d="m33 46 4-5m17-7 4 5m16 3 5-4M20 73h80"/></>}
+{s.kind===4 && <path d="M16 35q35-25 80 5M26 51q35-25 80 5M36 67q35-25 65 5"/>}
+</svg>)}
+</div>

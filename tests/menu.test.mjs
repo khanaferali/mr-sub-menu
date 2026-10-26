@@ -6,9 +6,9 @@ const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', impo
 const source = readFileSync(new URL('../src/data/menu.ts',import.meta.url),'utf8').replace("import catalog from './catalog.json';",`const catalog = ${JSON.stringify(catalog)};`);
 const compiled = ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
 const { getMenu,formatPrice } = await import('data:text/javascript;base64,'+Buffer.from(compiled).toString('base64'));
-test('legacy import has unique IDs, valid cents and category references',()=>{
-  assert.equal(catalog.categories.length,12); assert.equal(catalog.items.length,130);
-  assert.equal(new Set(catalog.items.map(i=>i.id)).size,130);
+test('editable catalog has unique IDs, valid cents and category references',()=>{
+  assert.equal(new Set(catalog.categories.map(c=>c.id)).size,catalog.categories.length);
+  assert.equal(new Set(catalog.items.map(i=>i.id)).size,catalog.items.length);
   for(const item of catalog.items){ assert.ok(Number.isInteger(item.price)&&item.price>=0); assert.ok(catalog.categories.some(c=>c.id===item.categoryId)); }
 });
 test('initial menus match and delivery overrides do not mutate dine-in',()=>{

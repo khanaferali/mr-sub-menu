@@ -45,3 +45,14 @@ Read `CONTENT-REVIEW.md` before public launch. The historical source is https://
 ## Accessibility and performance
 
 Native links and scrolling, visible focus, a skip link, semantic sections, accessible search feedback, RTL ingredient text, and reduced-motion support. Animation is limited to the welcome illustration/entrance. Menu pages do not load GSAP. Responsive tests should cover 320, 375, 390, 768 and 1440 pixel widths; device testing should still be completed before final launch.
+
+## Local administration
+
+Run `npm run admin` in this project and open http://127.0.0.1:4323/admin/.
+The editor runs separately from Astro, only on this computer. It is not linked from the website and is never copied into `dist`.
+
+Choose a category, then add or edit items. Prices are entered in dollars. Apply changes updates a draft; Save menu writes it to the project. Both menu modes currently share this catalog. Categories containing items must be emptied before deletion. Use the arrows to reorder, or hide entries without deleting them. Photos can be selected from `public/images`.
+
+Each save creates a timestamped copy of the previous catalog in `.admin-backups/`. Reload saved menu discards the current draft; saving a stale tab is rejected. Backups can be restored by copying the desired backup to `src/data/catalog.json` while the admin is stopped. Refresh the Astro development site after a save; run `npm run build` to refresh `dist` before publishing.
+
+This is a local convenience tool, not an authenticated online administration service. Anyone with access to this computer can use it. Do not expose it through a tunnel or change the loopback binding. Online migration requires authentication restricted to Ali, server-side authorization, persistent storage, and a publication workflow. The UI's API adapter and `admin/store.mjs` separate editing from storage to support that migration.

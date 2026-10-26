@@ -46,3 +46,41 @@ function trackCategory() {
 }
 window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(trackCategory);}},{passive:true});
 trackCategory();
+
+// One passive, frame-limited loop; animate only visible background layers.
+const motionBands = [...document.querySelectorAll<HTMLElement>('.menu-motion')];
+let motionFrame = 0;
+function renderMotion() {
+  motionFrame = 0;
+  if (reduced.matches) return;
+  const height = window.innerHeight;
+  const mobile = window.innerWidth <= 680;
+  motionBands.forEach(band => {
+    if (band.closest<HTMLElement>('.menu-section')?.hidden) return;
+    const rect = band.getBoundingClientRect();
+    if (rect.bottom < 0 || rect.top > height) return;
+    const progress = Math.max(-1, Math.min(1, (height / 2 - rect.top - rect.height / 2) / (height / 2 + rect.height / 2)));
+    band.querySelectorAll<HTMLElement | SVGElement>('[data-drift]').forEach(piece => {
+      const speed = Number(piece.dataset.drift);
+      const angle = Number(piece.dataset.angle || 0);
+      const x = Math.sin(progress * Math.PI) * speed * (mobile ? 28 : 65);
+      const y = progress * speed * (mobile ? -45 : -100);
+      piece.style.transform = `translate(-50%, -50%) translate3d(${x}px, ${y}px, 0) rotate(${angle + progress * speed * 90}deg)`;
+    });
+  });
+}
+function scheduleMotion() {
+  if (!motionFrame && !reduced.matches) motionFrame = requestAnimationFrame(renderMotion);
+}
+window.addEventListener('scroll', scheduleMotion, { passive: true });
+window.addEventListener('resize', scheduleMotion, { passive: true });
+input.addEventListener('input', scheduleMotion);
+clear.addEventListener('click', scheduleMotion);
+document.querySelector('#reset-search')?.addEventListener('click', scheduleMotion);
+reduced.addEventListener('change', () => {
+  if (reduced.matches) {
+    cancelAnimationFrame(motionFrame); motionFrame = 0;
+    motionBands.forEach(band => band.querySelectorAll<HTMLElement | SVGElement>('[data-drift]').forEach(piece => piece.style.removeProperty('transform')));
+  } else scheduleMotion();
+});
+scheduleMotion();
