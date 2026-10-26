@@ -1515,14 +1515,16 @@
     },
     {
       "id": "item-89a780cb-d581-4125-800b-e4e779624e9d",
-      "name": "Mix 5 Pcs + 1/2 Broasted",
+      "name": "Mix 5 Crispy Pcs + 1/2 Broasted",
       "hidden": false,
       "order": 131,
       "nameAr": "5 قطع كرسبي + نص فروج بروستد",
       "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل، بيبسي كبير",
       "price": 2050,
       "categoryId": "category-427eb877-ed04-4323-bd06-db00148eae1c",
-      "image": null
+      "image": null,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-c45f736b-73d2-4862-a59c-d25aa0b28d85",
