@@ -37,3 +37,6 @@
 .restaurant-contact-links .restaurant-location{grid-column:1/-1;border-color:var(--caramel);background:#f39e1d0b}.restaurant-location .location-arrow{margin-left:auto;color:var(--caramel);font-size:22px}.welcome-shell .restaurant-contact-links .restaurant-location{border-color:#987044;background:#f39e1d0b}.welcome-shell .restaurant-location .location-arrow{color:var(--amber)}
 
 .portion-prices{display:grid;gap:8px;text-align:right}.portion-prices>span{display:flex;align-items:baseline;justify-content:flex-end;gap:9px}.portion-prices small{font-size:9px;font-weight:400;color:var(--muted)}
+
+/* Inline SVG symbols inherit the surrounding size and color on every device. */
+.inline-icon{display:inline-block;width:1em;height:1em;vertical-align:-.125em;flex-shrink:0}.contact-close{display:grid;place-items:center}

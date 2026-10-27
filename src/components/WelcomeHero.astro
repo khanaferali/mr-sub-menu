@@ -7,12 +7,12 @@ import RestaurantContact from './RestaurantContact.astro';
 <div class="welcome-shell">
   <header class="welcome-header">
     <a href="/" class="brand" aria-label="Mr. Sub home"><img src="/logo.webp" width="68" height="68" alt="Mr. Sub — sandwiches & diner"/><span>MR. SUB<small>SANDWICHES & DINER</small></span></a>
-    <span class="header-note"><span class="little-star">✳</span> ORIGINAL SINCE 2008</span>
+    <span class="header-note"><span class="little-star"><Icon name="asterisk" class="inline-icon"/></span> ORIGINAL SINCE 2008</span>
   </header>
   <main id="main" class="welcome-main">
     <section class="welcome-copy" aria-labelledby="welcome-title">
       <p class="eyebrow welcome-reveal"><span></span> YOUR NEXT GOOD BITE</p>
-      <h1 id="welcome-title" class="welcome-reveal">GOOD FOOD.<br/><span>YOUR WAY.</span><i aria-hidden="true">✳</i></h1>
+      <h1 id="welcome-title" class="welcome-reveal">GOOD FOOD.<br/><span>YOUR WAY.</span><i aria-hidden="true"><Icon name="asterisk" class="inline-icon"/></i></h1>
       <p class="welcome-intro welcome-reveal">Pull up a chair. Or take the flavor with you.<br class="desktop-break"/> Your Mr. Sub moment starts here.</p>
       <div class="menu-choices welcome-reveal">
         <a href="/menu/dine-in/" class="menu-choice primary-choice"><span class="choice-icon"><Icon name="dine" /></span><span><small>MAKE YOURSELF AT HOME</small><strong>Dine-in menu</strong></span><Icon name="arrow" class="choice-arrow" /></a>
@@ -20,10 +20,10 @@ import RestaurantContact from './RestaurantContact.astro';
       </div>
       <p class="welcome-footnote welcome-reveal">Subs. Burgers. And all your favorites.</p>
     </section>
-    <div class="welcome-art"><FoodArt/><div class="diner-stamp"><span>DELICIOUS</span><strong>ON FIRE</strong><span>✳ ORIGINAL ✳</span></div></div>
+    <div class="welcome-art"><FoodArt/><div class="diner-stamp"><span>DELICIOUS</span><strong>ON FIRE</strong><span><Icon name="asterisk" class="inline-icon"/> ORIGINAL <Icon name="asterisk" class="inline-icon"/></span></div></div>
   </main>
   <RestaurantContact/>
-  <footer class="welcome-footer"><span>MADE FOR YOUR APPETITE.</span><div><span>SUBS</span><b>✳</b><span>BURGERS</span><b>✳</b><span>SANDWICHES</span><b>✳</b><span>MORE</span></div><span>MR. SUB · LEBANON</span></footer>
+  <footer class="welcome-footer"><span>MADE FOR YOUR APPETITE.</span><div><span>SUBS</span><b><Icon name="asterisk" class="inline-icon"/></b><span>BURGERS</span><b><Icon name="asterisk" class="inline-icon"/></b><span>SANDWICHES</span><b><Icon name="asterisk" class="inline-icon"/></b><span>MORE</span></div><span>MR. SUB · LEBANON</span></footer>
   <SiteCredit/>
 </div>
 <script>
