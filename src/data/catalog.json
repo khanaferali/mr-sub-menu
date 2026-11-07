@@ -1590,6 +1590,19 @@
       "halfPrice": null,
       "categoryId": "add-ons",
       "image": null
+    },
+    {
+      "id": "item-c7e96183-8903-4f6c-8561-5a69c29315df",
+      "name": "Wings 12 Pcs",
+      "hidden": false,
+      "order": 27,
+      "nameAr": "",
+      "description": "Regular, Barbeque, Buffalo, Honey Mustard, Mixed",
+      "price": 550,
+      "halfPortion": true,
+      "halfPrice": 250,
+      "categoryId": "broasted",
+      "image": null
     }
   ]
 }
