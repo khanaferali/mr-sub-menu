@@ -719,10 +719,12 @@
       "name": "Escalopino",
       "nameAr": "صحن اسكالوبينو",
       "description": "صدر دجاج بانيه - حبش - جبنة تشيدر - جبنة موزاريلا - صوص الشيف - سلطة سيزر - بطاطا",
-      "price": 1300,
+      "price": 1350,
       "image": null,
       "order": 19,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105827",
@@ -752,10 +754,12 @@
       "name": "Escalope",
       "nameAr": "اسكالوب صحن",
       "description": "",
-      "price": 1100,
+      "price": 1150,
       "image": null,
       "order": 3,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105831",
@@ -784,10 +788,12 @@
       "name": "Tawouk",
       "nameAr": "طاووق",
       "description": "",
-      "price": 1100,
+      "price": 1150,
       "image": null,
       "order": 2,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105834",
@@ -795,10 +801,12 @@
       "name": "Chicken Sub",
       "nameAr": "دجاج ساب",
       "description": "",
-      "price": 1100,
+      "price": 1150,
       "image": null,
       "order": 0,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105835",
@@ -816,10 +824,12 @@
       "name": "Chicken Milano",
       "nameAr": "صحن تشيكن ميلانو",
       "description": "صدران دجاج - بطاطا - باستا - خبز - زعتر - صوص ماشروم",
-      "price": 1600,
+      "price": 1650,
       "image": null,
       "order": 6,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105837",
@@ -827,10 +837,12 @@
       "name": "Pollo Alfredo",
       "nameAr": "صدر دجاج مشوي",
       "description": "مع الكريمة والفطر",
-      "price": 1200,
+      "price": 1250,
       "image": null,
       "order": 7,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105838",
@@ -838,10 +850,12 @@
       "name": "Chicken B.B.Q.",
       "nameAr": "صحن تشكن باربكيو",
       "description": "صدر دجاج باربيكيو - حبش - جبنة مشكلة - سلطة سيزر - بطاطا",
-      "price": 1500,
+      "price": 1550,
       "image": null,
       "order": 5,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105839",
@@ -849,10 +863,12 @@
       "name": "Fajita Plate",
       "nameAr": "صحن فاهيتا",
       "description": "",
-      "price": 1300,
+      "price": 1350,
       "image": null,
       "order": 1,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105840",
@@ -871,10 +887,12 @@
       "name": "Chicken Fries Box",
       "nameAr": "شكن فرايز بوكس",
       "description": "بطاطا - قطعتا دجاج كريسبي - تشيدر - هالبينو - صوص باربيكيو - مايونيز",
-      "price": 900,
+      "price": 950,
       "image": null,
       "order": 9,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-165288",
@@ -882,10 +900,12 @@
       "name": "Crispy Strips 8 Pcs",
       "nameAr": "كريسبي ستربس",
       "description": "بطاطا - سلطة مايونيز - كبيس - ثوم - صوص كوكتيل",
-      "price": 1500,
+      "price": 1570,
       "image": null,
       "order": 13,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-165290",
@@ -893,10 +913,12 @@
       "name": "Crispy Strips 3 Pcs",
       "nameAr": "كريسبي ستربس",
       "description": "بطاطا - سلطة مايونيز - كبيس - ثوم - صوص كوكتيل",
-      "price": 800,
+      "price": 830,
       "image": null,
       "order": 11,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-165291",
@@ -904,10 +926,12 @@
       "name": "Crispy Strips Platter 5 Pcs",
       "nameAr": "كريسبي ستربس",
       "description": "بطاطا - سلطة مايونيز - كبيس - ثوم - صوص كوكتيل",
-      "price": 1100,
+      "price": 1150,
       "image": null,
       "order": 12,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-165292",
@@ -915,10 +939,12 @@
       "name": "Crispy Strips 10 Pcs",
       "nameAr": "كريسبي ستربس",
       "description": "بطاطا - سلطة مايونيز - كبيس - ثوم - صوص كوكتيل",
-      "price": 1850,
+      "price": 1950,
       "image": null,
       "order": 14,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-165293",
@@ -926,10 +952,12 @@
       "name": "Crispy Strips 15 Pcs",
       "nameAr": "كريسبي ستربس",
       "description": "بطاطا - سلطة مايونيز - كبيس - ثوم - صوص كوكتيل",
-      "price": 2500,
+      "price": 2630,
       "image": null,
       "order": 15,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-150232",
@@ -937,10 +965,12 @@
       "name": "Farouj broasted 8 Pcs",
       "nameAr": "",
       "description": "بطاطا - سلطة مايونيز - كبيس - ثوم - صوص كوكتيل",
-      "price": 1700,
+      "price": 1800,
       "image": null,
       "order": 1,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-150233",
@@ -948,10 +978,12 @@
       "name": "1/2 farouj broasted",
       "nameAr": "",
       "description": "بطاطا - سلطة مايونيز - كبيس - ثوم - صوص كوكتيل",
-      "price": 900,
+      "price": 950,
       "image": null,
       "order": 0,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105853",
@@ -984,7 +1016,7 @@
       "name": "Chicken Caeser Salad",
       "nameAr": "سلطة دجاج سيزر",
       "description": "صدر دجاج - خس - بندورة كرزية - جبنة بارميزان - توست - صوص السيزر",
-      "price": 750,
+      "price": 850,
       "image": null,
       "order": 2,
       "hidden": false,
@@ -997,7 +1029,7 @@
       "name": "Caesar Salad",
       "nameAr": "سلطة سيزر",
       "description": "خس - بندورة كرزية - جبنة بارميزان - توست - صوص السيزر",
-      "price": 620,
+      "price": 630,
       "image": null,
       "order": 1,
       "hidden": false,
@@ -1010,11 +1042,12 @@
       "name": "Tuna Salad",
       "nameAr": "سلطة تونا",
       "description": "خس - خيار - تونا - ذرة - بندورة",
-      "price": 700,
+      "price": 750,
       "image": null,
       "order": 12,
       "halfPortion": true,
-      "halfPrice": 400
+      "halfPrice": 400,
+      "hidden": false
     },
     {
       "id": "item-105858",
@@ -1183,10 +1216,12 @@
       "name": "French Fries Box",
       "nameAr": "علبة بطاطا",
       "description": "",
-      "price": 300,
+      "price": 333,
       "image": null,
       "order": 0,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105751",
@@ -1215,10 +1250,12 @@
       "name": "French Fries Plate",
       "nameAr": "صحن بطاطا",
       "description": "",
-      "price": 650,
+      "price": 750,
       "image": null,
       "order": 1,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-150230",
@@ -1299,10 +1336,12 @@
       "name": "Farouj fahem",
       "nameAr": "فروج فحم",
       "description": "صحن رز كبير - بطاطا - كبيس - ثوم - دقوس",
-      "price": 1600,
+      "price": 1700,
       "image": null,
       "order": 1,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-150235",
@@ -1310,10 +1349,12 @@
       "name": "1/2 farouj fahem",
       "nameAr": "",
       "description": "رز صغير - بطاطا - ثوم - كبيس - دقوس",
-      "price": 850,
+      "price": 900,
       "image": null,
       "order": 0,
-      "hidden": false
+      "hidden": false,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-105841",
@@ -1515,9 +1556,11 @@
       "order": 1,
       "nameAr": "",
       "description": "بطاطا - سلطة مايونيز - كبيس - ثوم - صوص كوكتيل - بيبسي كبير",
-      "price": 2700,
+      "price": 2820,
       "categoryId": "category-427eb877-ed04-4323-bd06-db00148eae1c",
-      "image": null
+      "image": null,
+      "halfPortion": false,
+      "halfPrice": null
     },
     {
       "id": "item-89a780cb-d581-4125-800b-e4e779624e9d",
@@ -1526,7 +1569,7 @@
       "order": 0,
       "nameAr": "5 قطع كرسبي + نص فروج بروستد",
       "description": "بطاطا، سلطة مايونيز، كبيس، ثوم، صوص كوكيل، بيبسي كبير",
-      "price": 2050,
+      "price": 2150,
       "categoryId": "category-427eb877-ed04-4323-bd06-db00148eae1c",
       "image": null,
       "halfPortion": false,
